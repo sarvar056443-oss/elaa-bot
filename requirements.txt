@@ -1,0 +1,8 @@
+python-telegram-bot>=20.0
+google-generativeai>=0.3.2
+requests
+beautifulsoup4
+fake-useragent
+pymupdf
+Pillow
+duckduckgo-search>=4.0.0
